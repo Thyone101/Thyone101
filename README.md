@@ -1,67 +1,52 @@
 
-<div align="center">
+<p align="center">
+  <img src="./MARK.jpg" width="300" alt="Prem Rajpurohit" />
+</p>
 
-  <img src="./MARK.jpg" width="160" alt="Prem Rajpurohit" />
+<h1 align="center">PREM RAJPUROHIT</h1>
 
-  <h1>PREM RAJPUROHIT</h1>
+<h3 align="center">Frontend Developer · AI-Native Builder</h3>
 
-  <h3>Frontend Developer · AI-Native Builder</h3>
+<p align="center">
+  Building interfaces, exploring AI, and turning ideas into products.
+</p>
 
-  <p>
-    Building interfaces, exploring AI,<br/>
-    and turning ideas into products.
-  </p>
-
-  <p>
-    <a href="https://github.com/Thyone101">GitHub</a> ·
-    <a href="https://x.com/prempurohit359">X / Twitter</a> ·
-    <a href="https://picadda.vercel.app/">PicAdda</a>
-  </p>
-
-</div>
+<p align="center">
+  <a href="https://github.com/Thyone101">GitHub</a> ·
+  <a href="https://x.com/prempurohit359">X</a> ·
+  <a href="https://picadda.vercel.app/">PicAdda</a>
+</p>
 
 ---
 
-### 01 / ABOUT
+## ABOUT
 
-I'm a student and developer interested in the intersection of frontend engineering, AI, and product building.
+I'm a student and builder interested in frontend engineering, AI, and product development.
 
-I enjoy experimenting with new technologies, understanding how systems work behind the scenes, and turning everyday problems into things worth building.
+I like finding everyday problems, understanding how things work, and building solutions around them.
 
-Currently exploring AI-native development and building under **ANURA**.
+Currently exploring AI-native development and building projects under **ANURA**.
 
----
+## PROJECTS
 
-### 02 / PROJECTS
+### PicAdda
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A temporary shared photo space built for students and groups.
 
-**PICADDA**
+- Create or join rooms using a room code
+- Share and download photos
+- No accounts required
+- Temporary photo storage with room expiration
 
-A lightweight, temporary photo-sharing space built for students.
+[Live Project](https://picadda.vercel.app/) · [Source Code](https://github.com/Thyone101/PicAdda-WEB)
 
-[Live Project ↗](https://picadda.vercel.app/)
-
-[Source Code ↗](https://github.com/Thyone101/PicAdda-WEB)
-
-</td>
-<td width="50%" valign="top">
-
-**ANURA**
+### ANURA
 
 An umbrella for my experiments, ideas, and future products.
 
-*Something bigger is coming.*
+*God's plan. Something bigger is coming.*
 
-</td>
-</tr>
-</table>
-
----
-
-### 03 / CURRENTLY EXPLORING
+## CURRENTLY EXPLORING
 
 - Frontend Engineering
 - AI-Native Development
@@ -71,21 +56,10 @@ An umbrella for my experiments, ideas, and future products.
 
 ---
 
-### 04 / CONNECT
-
 <p align="center">
-  <a href="https://github.com/Thyone101">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://x.com/prempurohit359">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
-  </a>
+  <b>BUILD → BREAK → LEARN → REPEAT</b>
 </p>
 
-<div align="center">
-
-**BUILD → BREAK → LEARN → REPEAT**
-
-<sub>© Prem Rajpurohit · ANURA</sub>
-
-</div>
+<p align="center">
+  © Prem Rajpurohit · ANURA
+</p>
